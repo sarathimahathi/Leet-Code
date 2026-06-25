@@ -1,0 +1,50 @@
+cd Desktop
+mkdir Leetcode
+cd Leetcode
+git clone https://github.com/sarathimahathi/Leetcode.git
+cd Leetcode
+git clone https://github.com/sarathimahathi/Leetcode.git
+cd ..
+cd Leetcode
+code ..
+git init
+cls
+cd ..
+mkdir Gitpro
+cd Gitpro
+git inti
+git init
+git remote add origin https://github.com/sarathimahathi/Leetcode.git
+git status
+gti checkout
+git checkout
+git checkout main
+git branch
+git status
+code ..
+git status
+git add .
+git commit -m
+git commit -m "first initial commit"
+git push origin master
+git config -/
+git config -l
+git config --global init.defaultBranch main
+git config -l
+git status
+git branch -M main
+git status
+git add .
+git log
+git log --pretty=online --graph
+git log --pretty=oneline --graph
+git branch
+git branch newBranch
+git branch
+git switch newBranch
+git branch
+git status
+git switch main
+git merge new
+git merge newBranch
+doskey /history > commands.txt
